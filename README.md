@@ -66,3 +66,12 @@ After comparing both models, **Gaussian Naive Bayes** achieved better accuracy o
 
 - `Social_Network_Ads.ipynb`
 - `Social_Network_Ads.csv`
+
+## model result 
+
+## Gaussian NB
+<img width="488" height="288" alt="image" src="https://github.com/user-attachments/assets/c2726d49-a1d4-4765-a8e9-b4dc9fdbb897" />
+
+## KNN 
+<img width="513" height="287" alt="image" src="https://github.com/user-attachments/assets/e846ba3a-fbc2-4c9c-a94b-6c17b98539df" />
+
